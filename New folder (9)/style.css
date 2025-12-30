@@ -1,0 +1,32 @@
+.first-section{
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.btn{
+    background-color: blueviolet;
+    color: white;
+    font-size: 15px;
+    padding-inline: 20px;
+    padding-block: 9px;
+    border-radius: 5px;
+}
+.btn2{
+    border-color: blueviolet;
+    color: blueviolet;
+    margin: 20px;
+    font-size: 20px;
+    padding-inline: 30px;
+    padding-block: 9px;
+    background-color: white;
+}
+.second-section{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 100px;
+}
+.right-section{
+    display: flex;
+    gap: 50px;
+    
+}
